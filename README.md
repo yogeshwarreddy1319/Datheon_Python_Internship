@@ -28,5 +28,3 @@ Datheon_Python_Programming_Internship/
 ## Run
 See the README inside each task folder for instructions and examples.
 
-## Note
-The projects are provided as source code. Review and understand the code before submitting it as your own internship work, and follow any additional requirements in the official task pack.
